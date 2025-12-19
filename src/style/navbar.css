@@ -1,0 +1,426 @@
+/* Navbar asosiy stil */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background: white;
+  border-bottom: 1px solid #eaeaea;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navbar chap qismi */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6a1b9a;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: #8e24aa;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+/* Katalog tugmasi */
+.catalog-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f3e5f5;
+  color: #6a1b9a;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.catalog-btn:hover {
+  background: #e1bee7;
+  transform: translateY(-1px);
+}
+
+.catalog-icon {
+  font-size: 16px;
+}
+
+/* Qidiruv qutisi */
+/* Oldingi version */
+.search-box {
+  display: flex;
+  width: 500px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.search-box:focus-within {
+  border-color: #6a1b9a;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.search-btn {
+  padding: 12px 20px;
+  border: none;
+  background: #6a1b9a;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.search-btn:hover {
+  background: #5a148a;
+}
+
+.search-icon {
+  font-size: 16px;
+}
+
+/* ========== YANGILANGAN VERSIYA ========== */
+
+/* Navbar search box */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 500px;
+  max-width: 100%;
+  background: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Focus holati */
+.search-box:focus-within {
+  border-color: #6a1b9a;
+  box-shadow: 0 0 0 3px rgba(106, 27, 154, 0.1);
+}
+
+/* Search input */
+.search-box input {
+  flex: 1;
+  width: 100%;
+  padding: 12px 16px;
+  padding-right: 45px; /* Tugma uchun joy */
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  background: transparent;
+  color: #333;
+}
+
+/* Placeholder styling */
+.search-box input::placeholder {
+  color: #888;
+  font-weight: 400;
+}
+
+/* Search button */
+.search-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 45px;
+  padding: 0;
+  border: none;
+  background: #6a1b9a;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.search-btn:hover {
+  background: #5a148a;
+}
+
+/* Active state */
+.search-btn:active {
+  background: #4a137a;
+  transform: scale(0.95);
+}
+
+/* Disabled state */
+.search-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Search icon */
+.search-icon {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+/* Hoverda icon o'zgarsin */
+.search-btn:hover .search-icon {
+  transform: scale(1.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .search-box {
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .search-box input {
+    padding: 10px 14px;
+    padding-right: 40px;
+    font-size: 13px;
+  }
+  
+  .search-btn {
+    width: 40px;
+  }
+  
+  .search-icon {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-box {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .search-box input {
+    padding: 8px 12px;
+    padding-right: 35px;
+    font-size: 12px;
+  }
+  
+  .search-btn {
+    width: 35px;
+  }
+  
+  .search-icon {
+    font-size: 14px;
+  }
+}
+
+/* Dark mode support (agar kerak bo'lsa) */
+@media (prefers-color-scheme: dark) {
+  .search-box {
+    background: #2d2d2d;
+    border-color: #444;
+  }
+  
+  .search-box input {
+    color: #fff;
+    background: transparent;
+  }
+  
+  .search-box input::placeholder {
+    color: #aaa;
+  }
+  
+  .search-box:focus-within {
+    border-color: #9c27b0;
+    box-shadow: 0 0 0 3px rgba(156, 39, 176, 0.2);
+  }
+}
+
+
+/* Navbar o'ng qismi */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Foydalanuvchi ma'lumotlari */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.user-name {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Navbar linklari */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #555;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background: #f8f9fa;
+  color: #6a1b9a;
+  transform: translateY(-1px);
+}
+
+.nav-icon {
+  font-size: 16px;
+}
+
+.nav-text {
+  white-space: nowrap;
+}
+
+/* Savat */
+.cart {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff4444;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+  min-width: 18px;
+  text-align: center;
+}
+
+/* Kirish tugmasi */
+.login-btn-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #6a1b9a;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.login-btn-nav:hover {
+  background: #5a148a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(106, 27, 154, 0.3);
+}
+
+/* Chiqish tugmasi */
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: #666;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #fff5f5;
+  color: #ff4444;
+  border-color: #ff4444;
+  transform: translateY(-1px);
+}
+
+.logout-icon {
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+  
+  .search-box {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .search-box {
+    width: 100%;
+    order: 3;
+  }
+  
+  .nav-text {
+    display: none;
+  }
+  
+  .user-name {
+    display: none;
+  }
+}

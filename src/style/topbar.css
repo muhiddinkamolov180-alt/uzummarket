@@ -1,0 +1,147 @@
+.topbar {
+  width: 97%;
+  background: #f4f7fd;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: sans-serif;
+}
+
+.topbar-left,
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.region-wrapper {
+  position: relative;
+}
+.topbar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.topbar a:hover {
+  color: #6c63ff;
+}
+
+.region {
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.map-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; 
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.map-box {
+  width: 520px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+
+  box-shadow: 0 6px 25px rgba(0,0,0,0.25);
+
+  animation: scaleIn 0.25s ease;
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.map-box img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.back-btn {
+  padding: 10px 25px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #5246d1;
+}
+.lang-switch{
+  cursor: pointer;
+}
+
+
+
+.region:hover {
+  color: #7000ff;
+}
+
+.region-dropdown {
+  position: absolute;
+  left: 0;
+  top: 35px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  width: 180px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+  z-index: 100;
+  padding: 5px 0;
+}
+
+.dropdown-item {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dropdown-item:hover {
+  background: #f3f0ff;
+  color: #7000ff;
+}
+
+.topbar-right a,
+.topbar-left a {
+  font-size: 14px;
+  text-decoration: none;
+  color: #333;
+}
+
+.topbar-right a:hover,
+.topbar-left a:hover {
+  color: #7000ff;
+}
+
+.lang-switch {
+  cursor: pointer;
+  font-weight: 400;
+}
+
+
